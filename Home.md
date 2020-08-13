@@ -28,3 +28,34 @@
 - Register financial operation
 - Get total spendings of user
 - Get spendings of user organized by category
+
+## Issues
+
+Issues can have different types:
+- TASK
+- SUBTASK
+- BUG
+
+Issues of type **TASK** should follow the following structure: 
+
+> `TASK X_YYYY {titleOfIssue}`,
+
+> where X is the issue category, YYYY is the number of the issue being the first digit the category.
+
+> Example: `1_1001 Build API base structure` or `2_2001 Register user`
+
+> Existing categories are:
+> - 1 - Organization & Base Structure
+> - 2 - User Stories 
+
+Issues of type **SUBTASK** should follow the following structure: 
+
+> `SUBTASK X_YYYY_ZZ {titleOfIssue}`,
+
+> where ZZ is the number of the sub-issue inside the main issue's umbrella.
+
+Issues of type **BUG** should follow the following structure: 
+
+> `BUG {titleOfIssue}`.
+
+
